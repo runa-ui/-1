@@ -38,7 +38,7 @@ chat-client10は第9回chat-client09.cppをそのままコンパイルしたも�
 
 【実験1：第9回のスレッド型サーバ】
 端末A（network10から）：
-  ../network09/chat-server09 0
+  ../../network09/chat-server09 0
 ※追加sleepなし（0ms）。第9回のmutex待機実験B（10ms）とは区別。
 端末B：
   python3 run-load10.py threads 1 1 --hold 5
