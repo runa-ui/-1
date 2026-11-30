@@ -19,7 +19,7 @@ CXX="$(printenv CXX || echo c++)"
 "$CXX" -std=c++17 -Wall -Wextra -pthread -DBOOST_ERROR_CODE_HEADER_ONLY -I"$BOOST_INC" timer-sync.cpp -o timer-sync
 "$CXX" -std=c++17 -Wall -Wextra -pthread -DBOOST_ERROR_CODE_HEADER_ONLY -I"$BOOST_INC" timer-async.cpp -o timer-async
 "$CXX" -std=c++17 -Wall -Wextra -pthread -DBOOST_ERROR_CODE_HEADER_ONLY -I"$BOOST_INC" chat-server10-asio.cpp -o chat-server10-asio
-if [ -f ../../network09/chat-client09.cpp ]; then
+if [ -f ../../../network09/chat-client09.cpp ]; then
   "$CXX" -std=c++17 -Wall -Wextra -pthread ../network09/chat-client09.cpp -o chat-client10
 else
   echo "Note: class09 client source not found; server comparison unavailable." >&2
