@@ -49,7 +49,9 @@ public:
     void stop() {
         if (closed_) return;
         closed_ = true;
+        const bool wasJoined = !name_.empty();
         server_.remove(this);
+        if (wasJoined) server_.broadcast("INFO LEAVE " + name_);
         boost::system::error_code ignored;
         socket_.shutdown(tcp::socket::shutdown_both, ignored);
         socket_.close(ignored);
