@@ -18,8 +18,8 @@ def main():
     ap.add_argument("says", type=int)
     ap.add_argument("--hold", type=int, default=5)
     a = ap.parse_args()
-    if not 1 <= a.clients <= 40 or not 1 <= a.says <= 20:
-        ap.error("clients=1..40, says=1..20")
+    if not 1 <= a.clients <= 20 or not 1 <= a.says <= 20:
+        ap.error("clients=1..20, says=1..20")
     if a.clients * a.says > 400 or not 0 <= a.hold <= 10:
         ap.error("max 400 SAYs, hold=0..10 seconds")
     binary = ROOT / "chat-client10"
